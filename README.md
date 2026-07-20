@@ -1,16 +1,15 @@
-## Hi there 👋
 
-<!--
-**dockersh354/dockersh354** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Hi, I'm dockersh 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 🌱 I'm currently learning Git and version control
+
+- 💻 I'm interested in your interests e.g. cloud computing, web dev
+
+- 📫 How to reach me: dockersh@gmail.com
+
+## Projects
+
+- [git-learning-log]([https://github.com/your-github-username/git-learning-log](https://github.com/your-github-username/git-learning-log)) - My first Git project tracking a learning log
